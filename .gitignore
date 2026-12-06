@@ -2,3 +2,5 @@ _site
 .sass-cache/
 .jekyll-cache/
 .DS_Store
+# WordPress export: contains commenter emails, never publish
+wordpress.xml

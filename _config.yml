@@ -4,8 +4,7 @@ email: bill.burcham@gmail.com
 description: > # this means to ignore newlines until "baseurl:"
   Bill Burcham's launch platform.
 baseurl: "" # the subpath of your site, e.g. /blog/
-url: "http://memerocket.com" # the base hostname & protocol for your site
-twitter_username: billburcham
+url: "https://www.memerocket.com" # the base hostname & protocol for your site
 github_username:  Bill
 permalink: /:year/:month/:day/:title
 
@@ -19,3 +18,12 @@ safe: true
 
 whitelist:
   - jekyll-redirect-from
+
+# Keep these out of the published site.
+# (Setting exclude replaces Jekyll's defaults, so they are restated here.)
+exclude:
+  - wordpress.xml
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
